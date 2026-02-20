@@ -1,0 +1,56 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+  text-align: center;
+}
+
+.controls button,
+.search-container button {
+  padding: 6px 12px;
+  margin: 5px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.controls button.active {
+  background: #ff6b6b;
+  color: white;
+}
+
+.search-container input {
+  padding: 6px;
+  width: 200px;
+}
+
+.hidden {
+  display: none;
+}
+
+#recipe-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recipe-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.favorite-btn {
+  cursor: pointer;
+  font-size: 18px;
+  color: gray;
+  border: none;
+  background: none;
+}
+
+.favorite-btn.favorited {
+  color: red;
+}
