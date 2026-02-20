@@ -1,22 +1,17 @@
 body {
   font-family: Arial, sans-serif;
-  text-align: center;
   background-color: #f4f4f4;
+  text-align: center;
   margin: 0;
   padding: 20px;
 }
 
 h1 {
-  color: #333;
+  margin-bottom: 20px;
 }
 
 .controls {
   margin-bottom: 20px;
-}
-
-.filter-group,
-.sort-group {
-  margin: 10px 0;
 }
 
 .controls button {
@@ -26,7 +21,7 @@ h1 {
   background-color: #ddd;
   cursor: pointer;
   border-radius: 6px;
-  transition: 0.3s ease;
+  transition: 0.3s;
 }
 
 .controls button:hover {
@@ -40,7 +35,7 @@ h1 {
 
 #recipe-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 15px;
   margin-top: 20px;
 }
@@ -50,4 +45,32 @@ h1 {
   padding: 15px;
   border-radius: 8px;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.recipe-card button {
+  margin: 5px 5px 5px 0;
+  padding: 6px 10px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.recipe-card button:hover {
+  background-color: #2980b9;
+}
+
+/* Hidden sections */
+.hidden {
+  display: none;
+}
+
+.steps ul {
+  padding-left: 15px;
+}
+
+.ingredients ul {
+  padding-left: 15px;
 }
