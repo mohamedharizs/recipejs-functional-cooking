@@ -1,36 +1,32 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  text-align: center;
-  margin: 0;
+  font-family: Arial;
+  background: #f4f4f4;
   padding: 20px;
+  text-align: center;
 }
 
-h1 {
-  margin-bottom: 20px;
-}
-
-.controls {
-  margin-bottom: 20px;
-}
-
-.controls button {
-  padding: 8px 14px;
+.controls button,
+.search-container button {
+  padding: 6px 12px;
   margin: 5px;
   border: none;
-  background-color: #ddd;
+  background: #ddd;
   cursor: pointer;
-  border-radius: 6px;
-  transition: 0.3s;
-}
-
-.controls button:hover {
-  background-color: #bbb;
+  border-radius: 5px;
 }
 
 .controls button.active {
-  background-color: #ff6b6b;
+  background: #ff6b6b;
   color: white;
+}
+
+.search-container input {
+  padding: 6px;
+  width: 200px;
+}
+
+.hidden {
+  display: none;
 }
 
 #recipe-container {
@@ -41,36 +37,20 @@ h1 {
 }
 
 .recipe-card {
-  background-color: white;
+  background: white;
   padding: 15px;
   border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
   text-align: left;
 }
 
-.recipe-card button {
-  margin: 5px 5px 5px 0;
-  padding: 6px 10px;
-  border: none;
-  background-color: #3498db;
-  color: white;
+.favorite-btn {
   cursor: pointer;
-  border-radius: 5px;
+  font-size: 18px;
+  color: gray;
+  border: none;
+  background: none;
 }
 
-.recipe-card button:hover {
-  background-color: #2980b9;
-}
-
-/* Hidden sections */
-.hidden {
-  display: none;
-}
-
-.steps ul {
-  padding-left: 15px;
-}
-
-.ingredients ul {
-  padding-left: 15px;
+.favorite-btn.favorited {
+  color: red;
 }
